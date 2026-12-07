@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1133,
+  "structure": "umbrella",
+  "slug": "warwick4370-154",
+  "project": "business-directory-warwick-planning-guide-d2a37e6035eef0e5df146",
+  "parent_t1_ref": "warwick4370-015",
+  "node_role": "buffer",
+  "money_target": "warwick4370.com.au",
+  "primary_kw": "business directory warwick planning guide",
+  "intended_url": "https://aumedia.neocities.org/business-directory-warwick-planning-guide-d2a37e6035eef0e5df146/",
+  "tier": "T2",
+  "writeback_nonce": "1694428ed7f38170",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/business-directory-warwick-015/",
+      "anchor": "Business Directory Warwick: A Practical Local Search Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
